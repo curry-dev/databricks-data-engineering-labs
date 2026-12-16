@@ -30,8 +30,26 @@ See [setup](docs/setup.md). The notebooks are independent examples; run them in 
 
 ## Learning scope
 
-I also explored JDBC ingestion, binary files, SQL warehouses, Delta Sharing, Lakehouse Federation, row filters, column masks and governed tags during course exercises. These topics are not implemented in the standalone notebooks here.
+I also explored JDBC ingestion, binary files, SQL warehouses, Delta Sharing, Lakehouse Federation, row filters, column masks and governed tags during course exercises. These topics are covered in the course notebook exports rather than the four standalone examples.
+
+## GizmoBox architecture
+
+I explored a retail data model with customers, addresses, orders, memberships, payments and refunds.
+
+![GizmoBox data model](screenshots/gizmobox-data-model.png)
+
+The course architecture uses ADLS and Azure SQL as sources for Bronze, Silver and Gold tables.
+
+![Medallion architecture](screenshots/medallion-architecture.png)
+
+## Repository contents
+
+- `exports/`: two native Databricks course notebook exports (123 and 69 notebook entries, with overlap).
+- `data/course/`: GizmoBox, CircuitBox, stock prices and technology company datasets.
+- `data/customers/`, `data/orders/`, `data/stocks/`: small independent practice fixtures.
+- `notebooks/`: four standalone practice implementations.
+- `docs/`: setup and import instructions.
 
 ## Data and course credit
 
-The exercises were inspired by Udemy Databricks data engineering training. Course title and instructor are not confirmed. Original course notebooks are not redistributed. The included tiny fixtures are independently written examples; the original course datasets can be used locally if permitted by their terms.
+My practice follows Udemy Databricks data engineering training. The native exports, course datasets and architecture diagrams are course materials, not independently authored implementations. The exact course title, instructor and redistribution license are unconfirmed. Obtain permission before publicly distributing those materials. The four standalone examples use independent fixtures.

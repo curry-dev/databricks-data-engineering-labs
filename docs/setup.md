@@ -9,3 +9,7 @@
 ## Governance and jobs
 
 Use an Azure Databricks access connector and storage credential for external locations. Grant the job identity only the required catalog, schema, volume and table permissions. Keep checkpoint directories unique per stream. Schedule ingestion before downstream transformations, and stop publication on failed validation. Federation, sharing and governed tags require separate workspace configuration and are not enabled by these examples.
+
+## Native course notebooks
+
+In a Databricks workspace, use Import to upload either DBC file from `exports/` into a separate folder. The exports overlap, so keep them separate. Upload the appropriate files from `data/course/` to the landing storage expected by the notebooks. Review catalog names, storage paths, JDBC endpoints and permissions before running. Configure database credentials through a secret scope rather than entering passwords in notebook source. The JDBC and federation examples require environment-specific configuration. The course exports have not been validated in a live workspace.
